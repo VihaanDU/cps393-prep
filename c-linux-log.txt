@@ -8,11 +8,26 @@ Newest day at the top.
 STILL DIFFICULT
 Tick a line only after solving it from blank, with no hints.
 
-  [ ] Reading permissions like rwxr-x---
-      (a dash is an empty spot, not a divider)
-  [ ] Working out permission numbers (read 4, write 2, execute 1)
+  [x] Reading permissions like rwxr-x---
+      (a dash is an empty spot, not a divider), Dec 29
+  [x] Working out permission numbers (4, 2, 1), Dec 29
   [ ] Writing chmod with letters, with no spaces after the commas
   [ ] cp when the destination folder doesn't exist yet
+  [ ] Several paths in one command: each one starts from where I am
+  [ ] Patterns: saying "and" inside one pattern, with no space
+  [ ] Splitting a longer question into parts by myself
+  [ ] Putting a variable in the right place inside a path
+
+----------------------------------------------------------------------
+
+DAY 3: Wednesday, December 30, 2026
+
+GOAL
+  - Learn how grep works, then start Lab 2 Part II.
+  - Finish newday.sh, so it makes a folder named after today's date.
+  - Get Linux running on my Mac, so uname prints Linux.
+  - Problem 8 in problems/week-00.txt. 9 to 11 if there is time.
+  - Redo one chmod with letters from blank.
 
 ----------------------------------------------------------------------
 
@@ -24,19 +39,33 @@ GOAL
   - Solve problems 4 to 7 in problems/week-00.txt.
 
 WHAT I DID
-  - Started Lab 2.
-  [ ] 4. Permission drill          hints:
-  [ ] 5. First patterns            hints:
-  [ ] 6. Tree from memory          hints:
-  [ ] 7. Careful copies            hints:
+  [x] 4. Permission drill          hints: 0
+  [x] 5. First patterns            hints: 0
+  [x] 6. Tree from memory          hints: about 6
+  [x] 7. Careful copies            hints: 2
+  - Finished all 10 questions of Lab 2 Part I, with hints on most.
+  [ ] Wrote lab2.txt from memory and pushed it (tick if done)
+  - Started my first Bash script, newday.sh, for fun. It asks for my
+    goal and gets the date. The dated folder doesn't work yet.
 
 WHAT I FOUND DIFFICULT
-  Where I got stuck:
-  What I thought at first:
-  What made it click:
+  - One mkdir for a whole tree. I thought a path carried on from the
+    one before it. Each path starts from where I am. It clicked when I
+    wrote every path in full, starting with the same folder. My first
+    version took eight commands and the last one took one.
+  - "And" in patterns. I tried a space, && and a pipe to say "starts
+    with this and contains that". It clicked when I built one pattern
+    from left to right. No space means "and", and a space means "or".
+  - ? and *. I thought ? could stand for more than one character. It is
+    exactly one. Putting * beside it lets in any length.
+  - Splitting the question. The easy part was turning the parts into
+    symbols. By question 10 I split it into four parts by myself.
+  - newday.sh. echo shows the date but doesn't make a folder. The date
+    has to go inside the path, in the right order. Still working on it.
+  - The hardest part, in my own words:
 
-REDO FROM BLANK ON: Thursday, December 31
-FIRST STEP TOMORROW:
+REDO FROM BLANK ON: Thursday, December 31 (problem 6, and time it)
+FIRST STEP TOMORROW: open newday.sh and write the two paths on paper
 
 ----------------------------------------------------------------------
 
