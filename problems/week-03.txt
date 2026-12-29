@@ -1,0 +1,77 @@
+WEEK 3 (JAN 18 TO 24)
+=====================
+
+Bash: scripts, arguments, loops. C: loops.
+
+Mon Jan 18
+----------
+
+[ ] 1. file-kind.sh (Linux)
+    Takes one path and prints "file", "folder" or "nothing there". The
+    last one exits with 1, the others with 0.
+
+[ ] 2. Times table (C)
+    Read a number and print its table from 1 to 10, in the form "7 x 3 =
+    21".
+
+Tue Jan 19
+----------
+
+[ ] 3. args.sh (Linux)
+    Prints how many arguments it got, then each one numbered on its own
+    line.
+    Check: ./args.sh "a b" c prints "2", "1: a b" and "2: c".
+
+[ ] 4. Sum to n (C)
+    Read n and add 1 to n with a loop.
+    Check: 100 gives 5050 and 0 gives 0.
+
+Wed Jan 20
+----------
+
+[ ] 5. longest.sh (Linux)
+    Prints the longest line in a file, with its length first.
+    Check: a file with the lines "hi", "hello world" and an empty line
+    prints "11: hello world".
+
+[ ] 6. Backwards number (C)
+    Read a whole number and print it reversed, using only arithmetic.
+    Check: 1230 gives 321.
+
+Thu Jan 21
+----------
+
+[ ] 7. lower.sh (Linux)
+    Renames every file in a folder to lower case. If the new name
+    already exists, it skips that file and says so. Work in Linux,
+    because Mac ignores capitals in file names.
+
+[ ] 8. Number steps (C)
+    Read a height and print rows like these.
+    Check: 4 prints "1", "12", "123", "1234".
+
+Fri Jan 22
+----------
+
+[ ] 9. newday.sh (Linux)
+    A script that adds a blank entry to the top of "practice-log.txt",
+    with the right day number and today's date. Run it twice to prove
+    older entries stay as they were.
+
+[ ] 10. Until the end (C)
+    Read whole numbers until end of input (Ctrl-D), then print how many
+    there were, the smallest and the largest.
+    Check: "4 -2 9" gives 3, -2 and 9.
+
+Sun Jan 24
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./lines.sh FILE WORD (Linux)
+    Anything but two arguments, or an unreadable file, exits with 1.
+    Print each line that contains WORD as "N: line", then "X of Y lines
+    match".
+    Check: for the lines "red fish", "blue fish", "red car" and the word
+    "red", it prints "1: red fish", "3: red car", "2 of 3 lines match".

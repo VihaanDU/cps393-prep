@@ -1,0 +1,78 @@
+WEEK 6 (FEB 8 TO 14)
+====================
+
+Arrays and strings.
+
+Mon Feb 8
+---------
+
+[ ] 1. Flip it (C)
+    Reverse an array in place, without a second array. Test with 0, 1, 4
+    and 5 numbers.
+
+[ ] 2. Second largest (C)
+    Print the second largest different value in an array.
+    Check: "4 9 9 2" gives 4. Decide what to print when there isn't one.
+
+Tue Feb 9
+---------
+
+[ ] 3. Word count (C)
+    Read one line with "fgets" and count its words.
+    Check: "  two  words " gives 2.
+
+[ ] 4. common.sh (Linux)
+    Takes two files and prints the lines that are in both, once each, in
+    sorted order.
+
+Wed Feb 10
+----------
+
+[ ] 5. find_char (C)
+    Write "int find_char(char s[], char c)", which returns the first
+    position or -1.
+    Check: "l" in "hello" is 2, "z" is -1.
+
+[ ] 6. Letter counts (C)
+    Count each letter in a line, ignoring capitals.
+    Check: "Hello" gives e 1, h 1, l 2, o 1.
+
+Thu Feb 11
+----------
+
+[ ] 7. Add the arguments (C)
+    "./sum 3 4 5" prints 12. With no arguments it prints 0.
+
+[ ] 8. column.sh (Linux)
+    Takes a CSV file and a column number, and prints just that column. A
+    bad column number gives an error on stderr.
+
+Fri Feb 12
+----------
+
+[ ] 9. Anagrams (C)
+    Decide whether two words use exactly the same letters.
+    Check: "listen" and "silent" yes, "aab" and "abb" no.
+
+[ ] 10. Rotate (C)
+    Rotate an array left by k places.
+    Check: "1 2 3 4 5" with k = 2 gives "3 4 5 1 2". It should also work
+    when k is bigger than the length.
+
+Sun Feb 14
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./wallet.sh FILE (Linux)
+    Lines look like "in 50" or "out 20". After each line print the
+    balance. If there isn't enough money, print "refused" and change
+    nothing. End with "balance: X" and "refused: Y".
+    Check: "in 50", "out 20", "out 40", "in 5" prints 50, 30, refused,
+    35, "balance: 35", "refused: 1".
+
+[ ] 12. longest_run (C)
+    Write "int longest_run(char s[])", the length of the longest stretch
+    of one repeated character.
+    Check: "aabbbc" gives 3 and an empty string gives 0.

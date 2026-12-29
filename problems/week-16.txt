@@ -1,0 +1,33 @@
+WEEK 16 (APR 19 TO 25)
+======================
+
+Last ones, then rest.
+
+Mon Apr 19
+----------
+
+[ ] 1. ./runs.sh FILE (Linux)
+    Counts repeats that are next to each other, without "uniq".
+    Check: "a a b a", one per line, gives "a 2", "b 1", "a 1".
+
+[ ] 2. Every second one (C)
+    Remove every second node from a list and free it.
+    Check: "1 2 3 4 5" gives "1 3 5".
+
+Tue Apr 20
+----------
+
+[ ] 3. squeeze (C)
+    Return a new string with each run of spaces turned into one space.
+    The caller frees it. Zero leaks.
+
+[ ] 4. ./bigger.sh FILE (Linux)
+    Each line has two whole numbers. Print the bigger one, or "equal".
+    Skip lines that don't have exactly two. A missing file exits with 1.
+
+Wed Apr 21
+----------
+
+[ ] 5. The hardest one (C)
+    Pick the problem you found hardest in all 16 weeks and solve it from
+    blank. Then compare it with what you wrote in your log that day.

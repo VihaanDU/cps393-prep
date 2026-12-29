@@ -1,0 +1,100 @@
+SETUP WEEK (DEC 29 TO JAN 3)
+============================
+
+Moving around, permissions, and your first C files.
+
+Tue Dec 29
+----------
+
+[ ] 1. Three ways there (Linux)
+    From your home folder, get to "/usr/bin" in three different ways. At
+    least one must use a relative path. Write one line on why each one
+    works.
+
+[ ] 2. Newest and biggest (Linux)
+    List "/etc" in long format, newest first. Then list "/usr/bin",
+    biggest first, with sizes a person can read. Write down the top
+    entry of each.
+
+[ ] 3. What is it? (Linux)
+    Without opening them, find out what type of file "/bin/ls" is, and
+    what type one of your own text files is. Then open "/etc/services"
+    one screen at a time, search for "ssh" inside it, and quit.
+
+[ ] 4. Permission drill (Linux)
+    On paper: write the nine letters for "640", "711" and "555". Then
+    write the numbers for "rw-rw-r--", "r-x------" and "rwxr-x---".
+    Check all six with "chmod" and "ls -l" on a test file.
+
+[ ] 5. Hello from blank (C)
+    "hello.c" prints your first name on one line and "Day 2" on the
+    next. Compile with "gcc -Wall hello.c -o hello" and get no warnings.
+
+Wed Dec 30
+----------
+
+[ ] 6. Tree from memory (Linux)
+    Build a folder "school" that holds "cps393" and "python", with
+    "notes" and "labs" inside "cps393". Use one "mkdir" command.
+    Check: "find school -type d" prints 5 lines.
+
+[ ] 7. Careful copies (Linux)
+    Make three empty files. With one command, copy all three into a new
+    folder. Rename one of the copies, then delete the originals. Run
+    "ls" before and after every step.
+
+[ ] 8. Rectangle (C)
+    Store a width of 7 and a height of 4 in variables, then print the
+    area and the perimeter.
+    Check: 28 and 22.
+
+[ ] 9. Swap (C)
+    Store 3 and 9 in two variables. Print them, swap them using a third
+    variable, and print them again.
+
+Thu Dec 31
+----------
+
+[ ] 10. Editor drill (Linux)
+    In nano or Vim, write a 5-line file. Move the last line to the top,
+    delete one line, add a new one, search for a word, save and quit.
+    Check: "wc -l" says 5.
+
+[ ] 11. Three mistakes (C)
+    Type this in exactly as it is, then fix it using only the compiler's
+    messages. Fix the first error, compile again, repeat.
+
+        #include <stdio.h>
+
+        int main(void)
+        {
+            int age = 19
+            printf("I am %d years old\n, age);
+            return 0
+        }
+
+Fri Jan 1
+---------
+
+[ ] 12. Secret message (Linux)
+    "Lbh qvq vg" is English with every letter moved 13 places along the
+    alphabet. Decode it with one "echo", one pipe and one "tr".
+
+Sat Jan 2
+---------
+
+[ ] 13. Count the z's (Linux)
+    How many commands in "/usr/bin" start with the letter "z"? Get the
+    number with one line, without counting by eye.
+
+[ ] 14. Minutes to hours (C)
+    Store 135 minutes and print it as hours and minutes, using "/" and
+    "%".
+    Check: 2 hours 15 minutes.
+
+Sun Jan 3
+---------
+
+[ ] 15. Say it first (Linux)
+    Before running "ls -lt /etc | head -5", write what every part does
+    and what you expect to see. Then run it and correct your answer.

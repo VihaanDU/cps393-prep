@@ -1,0 +1,82 @@
+WEEK 5 (FEB 1 TO 7)
+===================
+
+C basics at full speed, with Bash kept warm.
+
+Mon Feb 1
+---------
+
+[ ] 1. Coins (C)
+    Read a number of cents and print the fewest quarters, dimes, nickels
+    and pennies.
+    Check: 68 gives 2, 1, 1 and 3.
+
+[ ] 2. toolong.sh (Linux)
+    Prints every line of a file longer than 80 characters, with its line
+    number.
+
+Tue Feb 2
+---------
+
+[ ] 3. Diamond (C)
+    Read n and print a diamond of stars, 2n-1 lines tall and 2n-1 wide
+    in the middle.
+    Check: n = 3 has rows of 1, 3, 5, 3 and 1 stars.
+
+[ ] 4. Binary (C)
+    Read a whole number and print it in binary with no leading zeros.
+    Check: 10 gives 1010 and 0 gives 0.
+
+Wed Feb 3
+---------
+
+[ ] 5. Calendar (C)
+    Read how many days a month has and which weekday it starts on, then
+    print the month in neat columns. Compare yours with "cal".
+
+[ ] 6. swapcase.sh (Linux)
+    Reads stdin and swaps capitals and small letters.
+    Check: "Hello World" gives "hELLO wORLD".
+
+Thu Feb 4
+---------
+
+[ ] 7. Collatz (C)
+    Start with n. If it's even, halve it. If it's odd, triple it and add
+    1. Count the steps to reach 1.
+    Check: 6 takes 8 steps.
+
+[ ] 8. Cube sums (C)
+    Print every three-digit number that equals the sum of the cubes of
+    its digits.
+    Check: 153, 370, 371, 407.
+
+Fri Feb 5
+---------
+
+[ ] 9. Running average (C)
+    After each number typed, print the average so far with two decimals.
+    Stop at end of input.
+    Check: 4 then 8 prints 4.00 then 6.00.
+
+[ ] 10. quiz.sh (Linux)
+    Reads questions from a file of "question|answer" lines, asks each
+    one and prints a score. The tricky part is reading the file and the
+    keyboard at the same time.
+
+Sun Feb 7
+---------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./minline.sh FILE (Linux)
+    Print the line with the fewest words, ignoring empty lines, as
+    "line" has X words. If two are equal, print the first.
+    Check: "one two three", "four", an empty line, "five six" prints
+    "four" has 1 words.
+
+[ ] 12. next_prime (C)
+    Write "int next_prime(int n)", which returns the smallest prime
+    bigger than n.
+    Check: 0 gives 2, 7 gives 11, 13 gives 17.

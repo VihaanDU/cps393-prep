@@ -1,0 +1,81 @@
+WEEK 2 (JAN 11 TO 17)
+=====================
+
+Linux: redirection, patterns, grep, sort, find. C: input and "if".
+
+Mon Jan 11
+----------
+
+[ ] 1. Split the streams (Linux)
+    Run "ls /etc /nope" so the good output goes to "out.txt" and the
+    error goes to "err.txt". Then run it again so both go to "all.txt".
+
+[ ] 2. Letter grade (C)
+    Read a mark. 80 and up is A, 70 is B, 60 is C, 50 is D, below that
+    is F. Anything outside 0 to 100 prints "invalid".
+    Check: 80 is A, 79 is B, 49 is F, 101 is invalid.
+
+Tue Jan 12
+----------
+
+[ ] 3. Pattern match (Linux)
+    Make the files "a1.txt a2.txt b1.txt b10.txt notes.md Report.TXT
+    .hidden". Write one pattern that lists exactly "a1.txt a2.txt
+    b1.txt", one that lists every text file whatever its capitals, and
+    one that lists only ".hidden".
+
+[ ] 4. Tiny calculator (C)
+    Read a line like "6 * 7" and print the result. Support "+ - * /".
+    Dividing by zero prints an error and returns 1.
+    Check: 42.
+
+Wed Jan 13
+----------
+
+[ ] 5. Word hunt (Linux)
+    Install a word list with "sudo apt install wamerican". In
+    "/usr/share/dict/words", use "grep" to find words that start with
+    "q" and don't have "u" next, and five-letter words that start and
+    end with the same letter.
+
+[ ] 6. What kind of character? (C)
+    Read one character and print "vowel", "consonant" or "not a letter".
+    Check: "e" vowel, "T" consonant, "7" not a letter.
+
+Thu Jan 14
+----------
+
+[ ] 7. Who uses which shell? (Linux)
+    From "/etc/passwd", print each login shell with how many accounts
+    use it, most common first. One pipeline.
+
+[ ] 8. Digit sum (C)
+    Read a four-digit number and print the sum of its digits, using only
+    "/" and "%".
+    Check: 2026 gives 10.
+
+Fri Jan 15
+----------
+
+[ ] 9. Big files (Linux)
+    Print only the number of files under "/usr" that are bigger than 5
+    MB, with no error messages on screen.
+
+[ ] 10. Triangle (C)
+    Read three sides and print "equilateral", "isosceles", "scalene" or
+    "not a triangle".
+    Check: 3 4 5 scalene, 5 5 8 isosceles, 1 2 3 not a triangle.
+
+Sun Jan 17
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. Lab 2 style (Linux)
+    Write a pattern for file names that (1) start with a digit, (2) have
+    exactly one character before a three-letter extension, (3) don't
+    start with a small letter, (4) contain at least two dots. Then write
+    a "grep" for lines that (5) are empty, (6) contain the word "the" in
+    any capitals but not "then", (7) contain a number with three or more
+    digits, (8) don't end in a full stop.

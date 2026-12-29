@@ -1,0 +1,83 @@
+WEEK 12 (MAR 22 TO 28)
+======================
+
+Bigger programs, "make" and "gdb".
+
+Mon Mar 22
+----------
+
+[ ] 1. String library (C)
+    Move your best string functions into "strutils.c" and "strutils.h",
+    with a separate test program.
+
+[ ] 2. Header guard (C)
+    Remove the guard from a header that holds a struct, include it twice
+    and read the error. Put it back and explain what it does.
+
+Tue Mar 23
+----------
+
+[ ] 3. make test (C)
+    Add a "test" target that builds and runs your string tests, and
+    fails if one fails.
+
+[ ] 4. build.sh (Linux)
+    Runs "make", saves the output to a dated log, and prints only "ok"
+    or "failed".
+
+Wed Mar 24
+----------
+
+[ ] 5. Find the crash (C)
+    Write a program that crashes inside a function called by another
+    function. Find the line using only "gdb" and "backtrace".
+
+[ ] 6. Watch it change (C)
+    Use "gdb" to stop a loop at the moment one variable goes over 100.
+
+Thu Mar 25
+----------
+
+[ ] 7. Same order (C)
+    Save a linked list to a file, then load it back in the same order.
+    Most first tries load it reversed.
+
+[ ] 8. stats.sh (Linux)
+    Reads whole numbers from stdin and prints the count, smallest,
+    largest and average.
+    Check: "2 4 9", one per line, gives 3, 2, 9 and 5.
+
+Fri Mar 26
+----------
+
+[ ] 9. Exam style, 25 minutes (Linux)
+    "./score.sh FILE": each line is a name followed by any number of
+    whole numbers. Print each name with its total, then "best: NAME". A
+    missing file exits with 1.
+    Check: "ann 3 4", "bob 10", "cy" gives ann 7, bob 10, cy 0, best:
+    bob.
+
+[ ] 10. Exam style, 25 minutes (C)
+    "./stairs N" prints N rows of "#", from 1 up to N wide, then "total:
+    X". Wrong arguments print "usage: stairs N" to stderr and return 1.
+    Check: 3 ends with "total: 6".
+
+Sun Mar 28
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./late.sh FILE (Linux)
+    Each line is a name and an arrival time, like "ann 09:05". The day
+    starts at 09:00. Print each name with the minutes late, 0 if on
+    time, then "total: X".
+    Check: "ann 09:05", "bob 08:50", "cy 10:15" prints ann 5, bob 0, cy
+    75, "total: 80".
+
+[ ] 12. ./cross N (C)
+    N is odd and at least 3. Print an N by N square with "#" on both
+    diagonals and "." everywhere else, then "marks: X". Wrong arguments
+    print a usage line to stderr and return 1. An even or small N prints
+    "bad size" to stderr and returns 1.
+    Check: 3 prints "#.#", ".#.", "#.#", "marks: 5".

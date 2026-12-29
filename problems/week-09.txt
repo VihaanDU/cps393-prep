@@ -1,0 +1,80 @@
+WEEK 9 (MAR 1 TO 7)
+===================
+
+Memory you manage yourself. Run Valgrind on everything.
+
+Mon Mar 1
+---------
+
+[ ] 1. make_range (C)
+    Write "int *make_range(int a, int b)", which returns a new array
+    from a to b.
+    Check: 3 and 6 give "3 4 5 6", with zero leaks.
+
+[ ] 2. Break it on purpose (C)
+    Write one program that frees twice and one that reads after freeing.
+    Run Valgrind and write down how each message looks.
+
+Tue Mar 2
+---------
+
+[ ] 3. my_strdup (C)
+    Return a new copy of a string that the caller must free. Test it
+    with an empty string.
+
+[ ] 4. tidy.sh (Linux)
+    Deletes the empty files in a folder. With "-n" it only says what it
+    would delete.
+
+Wed Mar 3
+---------
+
+[ ] 5. join (C)
+    Write "char *join(char words, int n, char sep)".
+    Check: "a", "b", "c" with "-" gives "a-b-c", with zero leaks.
+
+[ ] 6. Keep the evens (C)
+    Return a new array with only the even numbers, and give back its
+    length through a pointer.
+
+Thu Mar 4
+---------
+
+[ ] 7. Any length (C)
+    Read one line of any length from stdin, growing the buffer with
+    "realloc". Test it with 10,000 characters.
+
+[ ] 8. rotate.sh (Linux)
+    Keeps three old copies of a log: "log.2" becomes "log.3", "log.1"
+    becomes "log.2", "log" becomes "log.1", and a new empty "log"
+    appears.
+
+Fri Mar 5
+---------
+
+[ ] 9. Flip the grid (C)
+    Allocate a grid of rows and columns, then print it with rows and
+    columns swapped. Free everything.
+
+[ ] 10. Remove at index (C)
+    Add a remove function to your growable array. The later items slide
+    down, and a bad index changes nothing.
+
+Sun Mar 7
+---------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./types.sh DIR (Linux)
+    Print "files: X", "folders: Y" and "empty: Z" for what's directly
+    inside DIR, where Z counts the empty files. Ignore hidden names.
+    Exit with 1 if DIR isn't a folder. It must work with spaces in names
+    and on an empty folder.
+
+[ ] 12. intersect (C)
+    Write "int *intersect(int *a, int na, int *b, int nb, int *count)"
+    for two sorted arrays with no repeats. Return a new array of the
+    values in both, or NULL if there are none.
+    Check: "1 3 5 7" and "3 4 7" give "3 7" and a count of 2, with zero
+    leaks.

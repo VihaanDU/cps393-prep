@@ -1,0 +1,75 @@
+WEEK 13 (MAR 29 TO APR 4)
+=========================
+
+Sorting, searching and hash tables.
+
+Mon Mar 29
+----------
+
+[ ] 1. Selection sort (C)
+    Sort an array and count the comparisons.
+    Check: 5 numbers always take 10.
+
+[ ] 2. sorted.sh (Linux)
+    Exits with 0 if the numbers in a file are in order, and 1 if not.
+    Prints nothing.
+
+Tue Mar 30
+----------
+
+[ ] 3. Binary search (C)
+    Return the position of a value in a sorted array, or -1. Test the
+    first, the last, a missing one and an empty array.
+
+[ ] 4. First of many (C)
+    Change it to return the first match when there are repeats.
+    Check: 2 in "1 2 2 2 3" is at position 1.
+
+Wed Mar 31
+----------
+
+[ ] 5. Evens first (C)
+    Move all even numbers before the odd ones, in place, in one pass.
+
+[ ] 6. race.sh (Linux)
+    Runs two commands five times each and says which was faster on
+    average.
+
+Thu Apr 1
+---------
+
+[ ] 7. Spread the words (C)
+    Write a hash function that puts words in buckets 0 to 9. Run 50
+    words through it and print how many land in each. Improve it once.
+
+[ ] 8. Word counter (C)
+    Count the words in a file with your own hash table. Compare it with
+    a "sort | uniq -c" pipeline.
+
+Fri Apr 2
+---------
+
+[ ] 9. Sort strings (C)
+    Sort an array of words with "qsort" and your own compare function.
+    Then sort by length.
+
+[ ] 10. tophour.sh (Linux)
+    From the sample web log in January's log detective build, print the
+    busiest hour and its number of requests.
+
+Sun Apr 4
+---------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./lengths.sh FILE (Linux)
+    Count how many words there are of each length, shortest first.
+    Check: "a bb cc ddd" prints "1 1", "2 2", "3 1".
+
+[ ] 12. Queue (C)
+    Make a queue from a linked list with first and last pointers. Write
+    "void enqueue(queue *q, int v)", "int dequeue(queue *q, int *out)",
+    which returns 0 when it's empty, and "void move_to_back(queue *q)",
+    which sends the front node to the back without allocating. Test each
+    one on 0, 1 and 3 nodes.

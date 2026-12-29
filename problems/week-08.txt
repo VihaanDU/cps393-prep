@@ -1,0 +1,80 @@
+WEEK 8 (FEB 22 TO 28)
+=====================
+
+Structs, searching and sorting.
+
+Mon Feb 22
+----------
+
+[ ] 1. Points (C)
+    Make a "point" struct and a function for the distance between two
+    points.
+    Check: (0,0) and (3,4) give 5.00. Compile with "-lm".
+
+[ ] 2. Dates (C)
+    Make a "date" struct and a function that returns -1, 0 or 1
+    depending on which date is earlier.
+
+Tue Feb 23
+----------
+
+[ ] 3. Bookshelf (C)
+    Make an array of book structs with title and price, and print the
+    most expensive one.
+
+[ ] 4. stock.sh (Linux)
+    Reads lines of "item quantity" and adds up repeats.
+    Check: "apple 2", "pear 1", "apple 3" gives apple 5 and pear 1.
+
+Wed Feb 24
+----------
+
+[ ] 5. Bubble sort (C)
+    Sort an array and count the swaps.
+    Check: "3 2 1" takes 3 swaps.
+
+[ ] 6. Find a student (C)
+    Search an array of student structs by name. Return a pointer to the
+    match, or NULL.
+
+Thu Feb 25
+----------
+
+[ ] 7. Longest word (C)
+    Read text from stdin and print the longest word.
+    Check: "a quick test" gives quick.
+
+[ ] 8. levels.sh (Linux)
+    Counts the lines with ERROR, WARN and INFO in a log and prints a
+    neat table, including zeros.
+
+Fri Feb 26
+----------
+
+[ ] 9. Sentence case (C)
+    Capitalise the first letter of every sentence.
+    Check: "hello there. how are you" gives "Hello there. How are you".
+
+[ ] 10. Struct in a struct (C)
+    Put your "date" struct inside a "student" struct as a birthday, and
+    print the oldest student.
+
+Sun Feb 28
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./votes.sh FILE (Linux)
+    One name per line. Print each name with its votes, most first, and
+    names in alphabetical order when votes are equal. End with "winner:
+    NAME", or "tie".
+    Check: "ann bob ann cy bob ann", one per line, prints ann 3, bob 2,
+    cy 1, "winner: ann".
+
+[ ] 12. Above average (C)
+    Read up to 50 lines of "name price" from stdin into an array of
+    structs. Print the names priced above the average, in input order,
+    then "average: X.XX".
+    Check: "pens 2", "bag 30", "cup 4" prints "bag" and "average:
+    12.00".

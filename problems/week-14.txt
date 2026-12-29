@@ -1,0 +1,76 @@
+WEEK 14 (APR 5 TO 11)
+=====================
+
+Trees, processes and lists that loop.
+
+Mon Apr 5
+---------
+
+[ ] 1. Tree size (C)
+    Count the nodes in a binary search tree and find its height.
+
+[ ] 2. Smallest and largest (C)
+    Find both in a binary search tree without visiting every node.
+
+Tue Apr 6
+---------
+
+[ ] 3. Two of you (C)
+    Use "fork" so the parent and the child each print who they are. The
+    parent waits and always prints last.
+
+[ ] 4. stubborn.sh (Linux)
+    Counts up once a second. Ctrl-C prints how far it got, then "bye",
+    and exits cleanly. Use "trap".
+
+Wed Apr 7
+---------
+
+[ ] 5. Chop a line (C)
+    Split a line into words and print each on its own line. Handle extra
+    spaces.
+
+[ ] 6. Run ls -l (C)
+    Use "fork" and "execvp" to run "ls -l" from your program, then print
+    "finished".
+
+Thu Apr 8
+---------
+
+[ ] 7. How did it go? (C)
+    Run a command as a child and print its exit code.
+    Check: "true" gives 0 and "false" gives 1.
+
+[ ] 8. together.sh (Linux)
+    Starts "sleep 1", "sleep 2" and "sleep 3" at the same time and waits
+    for all of them.
+    Check: it takes about 3 seconds, not 6.
+
+Fri Apr 9
+---------
+
+[ ] 9. Both directions (C)
+    Insert after a node and delete a node in a doubly linked list. Print
+    it forwards and backwards to prove the links are right.
+
+[ ] 10. Count the circle (C)
+    Count the nodes in a circular list, starting from any node. An empty
+    list gives 0.
+
+Sun Apr 11
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./ranges.sh FILE (Linux)
+    The file holds sorted whole numbers, one per line. Print them as
+    ranges.
+    Check: 1 2 3 7 9 10 prints "1-3", "7", "9-10".
+
+[ ] 12. Lab 7 style (C)
+    For a circular doubly linked list, write "int size(clist *l)", "void
+    insert_before(clist *l, node *n, int v)" and "int remove_value(clist
+    *l, int v)", which removes the first match and returns 1, or 0 if
+    there isn't one. Test removing the first node, the last node and the
+    only node.

@@ -1,0 +1,80 @@
+WEEK 7 (FEB 15 TO 21)
+=====================
+
+Pointers. Draw every problem before you type.
+
+Mon Feb 15
+----------
+
+[ ] 1. Predict it (C)
+    On paper, with a drawing: "int a = 5; int *p = &a; *p = 7; int b =
+    *p; b++;" What are "a" and "b"? Then run it.
+
+[ ] 2. add_one (C)
+    Write "void add_one(int *n)". Then write a version without the
+    pointer and explain why it does nothing.
+
+Tue Feb 16
+----------
+
+[ ] 3. largest (C)
+    Write "int *largest(int *a, int n)", which returns a pointer to the
+    biggest number, or NULL when n is 0.
+
+[ ] 4. dupes.sh (Linux)
+    Finds files in a folder with identical contents, whatever their
+    names. Look up "md5sum".
+
+Wed Feb 17
+----------
+
+[ ] 5. Compare with pointers (C)
+    Write your own "strcmp" using only pointers.
+    Check: "apple" and "banana" is negative, two equal words is 0.
+
+[ ] 6. trim (C)
+    Write "void trim(char *s)", which removes spaces and newlines from
+    the end of a string. Test it on an empty string and on one that's
+    all spaces.
+
+Thu Feb 18
+----------
+
+[ ] 7. split_time (C)
+    Write "void split_time(int secs, int *h, int *m, int *s)".
+    Check: 3725 gives 1, 2 and 5.
+
+[ ] 8. addup.sh (Linux)
+    Adds the numbers on stdin and ignores lines that aren't whole
+    numbers.
+    Check: "3", "x", "4" gives 7.
+
+Fri Feb 19
+----------
+
+[ ] 9. The vanishing array (C)
+    Write a function that makes an array inside itself and returns a
+    pointer to it. Read the compiler's warning, then explain in two
+    sentences why it's broken.
+
+[ ] 10. Two-pointer reverse (C)
+    Reverse a string in place with one pointer at each end.
+    Check: "abcd" gives "dcba".
+
+Sun Feb 21
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./middle.sh FILE A B (Linux)
+    Print lines A to B, then "printed X lines". Wrong arguments, an
+    unreadable file or A bigger than B exits with 1. If B is past the
+    end, stop at the last line.
+    Check: for a file with the lines "a" to "e", "2 4" prints b, c, d
+    and "printed 3 lines". "4 9" prints d, e and "printed 2 lines".
+
+[ ] 12. remove_char (C)
+    Write "int remove_char(char *s, char c)" with pointers only. It
+    removes every c from s in place and returns how many it removed.
+    Check: "banana" without "a" becomes "bnn" and returns 3.

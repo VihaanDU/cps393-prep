@@ -1,0 +1,88 @@
+WEEK 1 (JAN 4 TO 10)
+====================
+
+Linux: paths, links, quoting, permissions. C: variables, printing, first
+decisions.
+
+Mon Jan 4
+---------
+
+[ ] 1. Path puzzle (Linux)
+    You're in "/usr/share/man". On paper, write the shortest relative
+    path to "/usr/bin", to "/etc" and to "/var/log". Test each one with
+    "ls".
+
+[ ] 2. Receipt (C)
+    Store the prices 4.50, 12.25 and 0.99, then print the total with two
+    decimals.
+    Check: 17.74.
+
+Tue Jan 5
+---------
+
+[ ] 3. Two kinds of link (Linux)
+    Make a file with some text, one hard link to it and one symbolic
+    link to it. Look at them with "ls -li". Delete the original file.
+    Which link still works, and why?
+
+[ ] 4. Celsius (C)
+    Convert Celsius to Fahrenheit and print one decimal.
+    Check: 25 gives 77.0 and 0 gives 32.0.
+
+Wed Jan 6
+---------
+
+[ ] 5. Quote maze (Linux)
+    Predict each line on paper, then run it. Explain every one you got
+    wrong.
+
+        echo $((2+3))
+        echo '$((2+3))'
+        echo "$((2+3))"
+        echo {a,b}{1,2,3}
+        echo *
+        echo "*"
+
+[ ] 6. Type trap (C)
+    Print "7/2", "7.0/2" and "7%2". Explain why the first two differ.
+    Check: 3, 3.5 and 1.
+
+Thu Jan 7
+---------
+
+[ ] 7. Locked folder (Linux)
+    Work as a normal user, because root ignores permissions. Make a
+    folder with one file in it. Take away the folder's "x", then try
+    "ls", "cd" and "cat" on the file. Put "x" back, take away "r", and
+    try again. What does each letter do for a folder?
+
+[ ] 8. Bigger one (C)
+    Read two whole numbers with "scanf" and print the bigger one, or
+    "equal".
+
+Fri Jan 8
+---------
+
+[ ] 9. Default permissions (Linux)
+    Find out what "umask" prints on your machine. Use it to predict the
+    permissions of a new file and a new folder, then make both and
+    check.
+
+[ ] 10. Leap year (C)
+    Read a year and print "leap" or "not leap".
+    Check: 1900 not leap, 2000 leap, 2024 leap, 2026 not leap.
+
+Sun Jan 10
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. Lab 1 style (Linux)
+    Give two "chmod" commands for each, one with numbers and one with
+    letters. (a) "notes.txt" is "-rw-rw-rw-". Only the owner should be
+    able to change it, and everyone can still read it. (b) The folder
+    "shared/" is "drwx------". Let the group enter it and list it, but
+    not create files. (c) You don't know the current permissions of
+    "run.sh". The owner gets everything, the group can read and run it,
+    others get nothing.

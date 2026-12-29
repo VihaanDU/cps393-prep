@@ -1,0 +1,79 @@
+WEEK 10 (MAR 8 TO 14)
+=====================
+
+Linked lists and recursion.
+
+Mon Mar 8
+---------
+
+[ ] 1. Recursive palindrome (C)
+    Check a word using recursion and no loop.
+    Check: "level" yes, "lever" no.
+
+[ ] 2. Towers of Hanoi (C)
+    Print the moves for n disks and count them.
+    Check: 3 disks take 7 moves.
+
+Tue Mar 9
+---------
+
+[ ] 3. Length and sum (C)
+    Write both for a linked list: once with a loop and once with
+    recursion.
+
+[ ] 4. tree.sh (Linux)
+    Prints a folder and everything under it, indented by depth, using a
+    function that calls itself.
+
+Wed Mar 10
+----------
+
+[ ] 5. Sorted insert (C)
+    Insert into a list so it's always in order.
+    Check: 5, 2, 9 gives 2 5 9.
+
+[ ] 6. From the end (C)
+    Find the nth node from the end in one pass.
+    Check: "1 2 3 4 5" with n = 2 gives 4.
+
+Thu Mar 11
+----------
+
+[ ] 7. No repeats (C)
+    Remove duplicates from a sorted list and free them.
+    Check: "1 1 2 3 3" gives "1 2 3".
+
+[ ] 8. factorial.sh (Linux)
+    Uses a recursive function.
+    Check: 5 gives 120 and 0 gives 1.
+
+Fri Mar 12
+----------
+
+[ ] 9. Middle node (C)
+    Find the middle in one pass with a slow and a fast pointer.
+    Check: "1 2 3 4 5" gives 3.
+
+[ ] 10. There and back (C)
+    Turn an array into a list, then the list into a new array. Check
+    they match, with zero leaks.
+
+Sun Mar 14
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./pal.sh FILE (Linux)
+    For each line print "yes" if it reads the same backwards, otherwise
+    "no". End with "palindromes: X".
+    Check: "level", "hello", "noon" prints yes, no, yes and
+    "palindromes: 2".
+
+[ ] 12. More stack functions (C)
+    Use the "node" and "stack" structs from your exam practice Q1. Write
+    "int contains(stack *st, int v)", "void reverse_stack(stack *st)",
+    and "int pop_until(stack *st, int v)", which frees nodes until v is
+    on top and returns how many it freed.
+    Check: with 1 2 3 4 from the top, "pop_until" 3 returns 2 and leaves
+    3 4. If v isn't there, the stack ends up empty.

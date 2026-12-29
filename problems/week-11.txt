@@ -1,0 +1,76 @@
+WEEK 11 (MAR 15 TO 21)
+======================
+
+Files and arguments.
+
+Mon Mar 15
+----------
+
+[ ] 1. myhead (C)
+    "./myhead FILE N" prints the first N lines. Wrong arguments and a
+    missing file each give a message on stderr and return 1.
+
+[ ] 2. mygrep (C)
+    "./mygrep WORD FILE" prints matching lines with line numbers.
+    Compare it with "grep -n".
+
+Tue Mar 16
+----------
+
+[ ] 3. mycp (C)
+    Copies a file byte by byte. Prove it worked on a picture using
+    "cmp".
+
+[ ] 4. show.sh (Linux)
+    Prints a file. "-n" adds line numbers, "-u" makes it upper case, and
+    both work together. Use "getopts".
+
+Wed Mar 17
+----------
+
+[ ] 5. Top score (C)
+    Read a CSV of "name,score" and print who has the highest score.
+    Decide what to do with a bad line.
+
+[ ] 6. count (C)
+    "./count -l FILE" counts lines, "-w" counts words. No flag prints
+    both.
+
+Thu Mar 18
+----------
+
+[ ] 7. Bytes in hex (C)
+    Print the first 16 bytes of a file in hex.
+    Check: a file holding "Hi" and a newline gives "48 69 0a".
+
+[ ] 8. missing.sh (Linux)
+    Takes two folders and lists the file names that are only in the
+    first.
+
+Fri Mar 19
+----------
+
+[ ] 9. Log it (C)
+    ./log "message" adds the message to "log.txt" with the date and
+    time. Running it twice keeps both lines.
+
+[ ] 10. Merge files (C)
+    Two files hold sorted numbers. Write a third with all of them in
+    order, without loading either file into an array.
+
+Sun Mar 21
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 11. ./zip.sh FILE1 FILE2 (Linux)
+    Print the lines of two files in turn, starting with the first file.
+    When one runs out, print the rest of the other.
+    Check: "a b c" and "1", one per line, prints a, 1, b, c.
+
+[ ] 12. ./replace FILE OLD NEW (C)
+    OLD and NEW are single characters. Print the file with every OLD
+    changed to NEW, and print the number of changes to stderr. Wrong
+    arguments or a missing file return 1.
+    Check: "banana" with "a" and "o" prints "bonono" and 3.

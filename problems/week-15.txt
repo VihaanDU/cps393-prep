@@ -1,0 +1,76 @@
+WEEK 15 (APR 12 TO 18)
+======================
+
+Exam style. Give each one 25 minutes, "man" pages only.
+
+Mon Apr 12
+----------
+
+[ ] 1. ./oddeven.sh FILE (Linux)
+    Counts the words with an odd number of letters and the words with an
+    even number, and prints "odd: X" and "even: Y". A missing file exits
+    with 1.
+    Check: "a bb ccc dd" gives 2 and 2.
+
+[ ] 2. Move to the back (C)
+    Write "void rotate(list *l, int k)", which moves the first k nodes
+    of a linked list to the end.
+    Check: "1 2 3 4 5" with k = 2 gives "3 4 5 1 2".
+
+Wed Apr 14
+----------
+
+[ ] 3. Your own worst (C)
+    Look through your log for the C problem that took the most hints.
+    Redo it from blank.
+
+[ ] 4. Your own worst (Linux)
+    Do the same with a Bash problem.
+
+Thu Apr 15
+----------
+
+[ ] 5. ./diffs.sh FILE1 FILE2 (Linux)
+    Compares two files line by line and prints the number of each line
+    that differs, then "X different". Extra lines in the longer file
+    count. Don't use "diff".
+    Check: "a b c" and "a x c d", one letter per line, gives 2, 4 and "2
+    different".
+
+[ ] 6. ./wrap.sh FILE N (Linux)
+    Prints a file with no line longer than N characters, breaking long
+    lines exactly at N.
+    Check: "abcdefg" with N = 3 gives "abc", "def", "g".
+
+Fri Apr 16
+----------
+
+[ ] 7. ./board W H (C)
+    Prints a W by H checkerboard of "#" and ".", starting with "#".
+    Wrong arguments give a usage message and return 1.
+    Check: 3 and 2 give "#.#" and ".#.".
+
+[ ] 8. Remove all (C)
+    Write "int remove_all(list *l, int v)", which removes every node
+    holding v and returns how many.
+    Check: "2 1 2 2" with v = 2 leaves "1" and returns 3, with zero
+    leaks.
+
+Sun Apr 18
+----------
+
+CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
+files and I'll mark them.
+
+[ ] 9. ./stock.sh FILE (Linux)
+    Lines look like "apples +5" or "pears -2". Print the final count of
+    each item in alphabetical order, then "negative: X", the number of
+    items below zero.
+    Check: "apples +5", "pears +2", "apples -3", "pears -4" prints
+    apples 2, pears -2, "negative: 1".
+
+[ ] 10. ./bars N N ... (C)
+    For each argument print the number and that many "#", then "longest:
+    X". With no arguments or a negative number, print a message to
+    stderr and return 1.
+    Check: "3 1 4" prints "3 ###", "1 #", "4 ####", "longest: 4".
