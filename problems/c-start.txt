@@ -1,0 +1,139 @@
+FIRST C PROBLEMS
+================
+
+Start these when Lab 4 is finished and marked, not before. Work in
+Linux. On a C day, do the next one here first, then the problem in that
+week's file. New idea? Read only that section of the CS50x week 1 notes
+first: https://cs50.harvard.edu/x/notes/1/
+
+Printing and variables
+----------------------
+
+[ ] 1. Hello from blank (C)
+    "hello.c" prints your first name on one line and "My first C
+    program" on the next. Compile with "gcc -Wall hello.c -o hello" and
+    get no warnings.
+
+[ ] 2. Three mistakes (C)
+    Type this in exactly as it is, then fix it using only the compiler's
+    messages. Fix the first error, compile again, repeat.
+
+        #include <stdio.h>
+
+        int main(void)
+        {
+            int age = 19
+            printf("I am %d years old\n, age);
+            return 0
+        }
+
+[ ] 3. Rectangle (C)
+    Store a width of 7 and a height of 4 in variables, then print the
+    area and the perimeter.
+    Check: 28 and 22.
+
+[ ] 4. Swap (C)
+    Store 3 and 9 in two variables. Print them, swap them using a third
+    variable, and print them again.
+
+[ ] 5. Receipt (C)
+    Store the prices 4.50, 12.25 and 0.99, then print the total with two
+    decimals.
+    Check: 17.74.
+
+[ ] 6. Minutes to hours (C)
+    Store 135 minutes and print it as hours and minutes, using "/" and
+    "%".
+    Check: 2 hours 15 minutes.
+
+[ ] 7. Type trap (C)
+    Print "7/2", "7.0/2" and "7%2". Explain why the first two differ.
+    Check: 3, 3.5 and 1.
+
+[ ] 8. Celsius (C)
+    Convert Celsius to Fahrenheit and print one decimal.
+    Check: 25 gives 77.0 and 0 gives 32.0.
+
+[ ] 9. Digit sum (C)
+    Read a four-digit number and print the sum of its digits, using only
+    "/" and "%".
+    Check: 2026 gives 10.
+
+Decisions
+---------
+
+[ ] 10. Bigger one (C)
+    Read two whole numbers with "scanf" and print the bigger one, or
+    "equal".
+
+[ ] 11. Leap year (C)
+    Read a year and print "leap" or "not leap".
+    Check: 1900 not leap, 2000 leap, 2024 leap, 2026 not leap.
+
+[ ] 12. Letter grade (C)
+    Read a mark. 80 and up is A, 70 is B, 60 is C, 50 is D, below that
+    is F. Anything outside 0 to 100 prints "invalid".
+    Check: 80 is A, 79 is B, 49 is F, 101 is invalid.
+
+[ ] 13. Tiny calculator (C)
+    Read a line like "6 * 7" and print the result. Support "+ - * /".
+    Dividing by zero prints an error and returns 1.
+    Check: 42.
+
+[ ] 14. What kind of character? (C)
+    Read one character and print "vowel", "consonant" or "not a letter".
+    Check: "e" vowel, "T" consonant, "7" not a letter.
+
+[ ] 15. Triangle (C)
+    Read three sides and print "equilateral", "isosceles", "scalene" or
+    "not a triangle".
+    Check: 3 4 5 scalene, 5 5 8 isosceles, 1 2 3 not a triangle.
+
+Loops
+-----
+
+[ ] 16. Times table (C)
+    Read a number and print its table from 1 to 10, in the form "7 x 3 =
+    21".
+
+[ ] 17. Sum to n (C)
+    Read n and add 1 to n with a loop.
+    Check: 100 gives 5050 and 0 gives 0.
+
+[ ] 18. Backwards number (C)
+    Read a whole number and print it reversed, using only arithmetic.
+    Check: 1230 gives 321.
+
+[ ] 19. Number steps (C)
+    Read a height and print rows like these.
+    Check: 4 prints "1", "12", "123", "1234".
+
+[ ] 20. Until the end (C)
+    Read whole numbers until end of input (Ctrl-D), then print how many
+    there were, the smallest and the largest.
+    Check: "4 -2 9" gives 3, -2 and 9.
+
+Functions
+---------
+
+[ ] 21. is_prime (C)
+    Write "int is_prime(int n)" and use it to print every prime below
+    30.
+    Check: 2 3 5 7 11 13 17 19 23 29.
+
+[ ] 22. power (C)
+    Write "int power(int base, int exp)" with a loop.
+    Check: 2 and 10 give 1024, 5 and 0 give 1.
+
+[ ] 23. gcd (C)
+    Write "int gcd(int a, int b)", the largest number that divides both.
+    Check: 48 and 18 give 6, 17 and 5 give 1.
+
+[ ] 24. Shrink main (C)
+    Rebuild your letter grade program with separate functions for
+    checking, grading and printing. "main" must stay under 10 lines.
+
+[ ] 25. Perfect numbers (C)
+    A perfect number equals the sum of its smaller divisors, like 6 = 1
+    + 2 + 3. Print all of them up to 10,000.
+    Check: 6, 28, 496, 8128.

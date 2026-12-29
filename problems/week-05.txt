@@ -1,7 +1,7 @@
 WEEK 5 (FEB 1 TO 7)
 ===================
 
-C basics at full speed, with Bash kept warm.
+C basics, with Bash kept warm. The C problems wait until Lab 4 is done.
 
 Mon Feb 1
 ---------

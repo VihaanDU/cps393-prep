@@ -1,7 +1,7 @@
 WEEK 4 (JAN 25 TO 31)
 =====================
 
-Bash: functions, "case", "sed", "awk". C: writing your own functions.
+For Lab 4: functions and "sed", then "case" and "awk" for the Bash test.
 
 Mon Jan 25
 ----------
@@ -11,10 +11,9 @@ Mon Jan 25
     anything else.
     Check: "42" yes, "-7" yes, "4a" no, an empty string no.
 
-[ ] 2. is_prime (C)
-    Write "int is_prime(int n)" and use it to print every prime below
-    30.
-    Check: 2 3 5 7 11 13 17 19 23 29.
+[ ] 2. initials (Linux)
+    A function that prints the first letter of each word as a capital.
+    Check: initials "ada king lovelace" prints "AKL".
 
 Tue Jan 26
 ----------
@@ -23,9 +22,10 @@ Tue Jan 26
     Shows a menu in a loop, using "case": "d" prints the date, "f"
     counts files here, "q" quits. Anything else prints "unknown".
 
-[ ] 4. power (C)
-    Write "int power(int base, int exp)" with a loop.
-    Check: 2 and 10 give 1024, 5 and 0 give 1.
+[ ] 4. join_by (Linux)
+    A function that puts its first argument between all the others.
+    Check: "join_by - a b c" prints "a-b-c", and "join_by - a" prints
+    "a".
 
 Wed Jan 27
 ----------
@@ -35,32 +35,25 @@ Wed Jan 27
     command, print the total and the average.
     Check: 12 and 4.
 
-[ ] 6. gcd (C)
-    Write "int gcd(int a, int b)", the largest number that divides both.
-    Check: 48 and 18 give 6, 17 and 5 give 1.
+[ ] 6. Date flipper (Linux)
+    With one "sed" command, turn every date like "2027-01-29" in a file
+    into "29/01/2027".
 
 Thu Jan 28
 ----------
 
-[ ] 7. old-files.sh (Linux)
-    Takes a folder and a number of days, and lists files not changed in
-    that long. Test it with files made by touch -d "10 days ago".
-
-[ ] 8. Shrink main (C)
-    Rebuild your Week 2 letter grade program with separate functions for
-    checking, grading and printing. "main" must stay under 10 lines.
+[ ] 7. ./newest.sh DIR (Linux)
+    Prints the name of the file in DIR that changed most recently. An
+    empty folder prints "nothing here" to stderr and exits with 1. It
+    must work when a name has spaces in it.
 
 Fri Jan 29
 ----------
 
-[ ] 9. Date flipper (Linux)
-    With one "sed" command, turn every date like "2027-01-29" in a file
-    into "29/01/2027".
-
-[ ] 10. Perfect numbers (C)
-    A perfect number equals the sum of its smaller divisors, like 6 = 1
-    + 2 + 3. Print all of them up to 10,000.
-    Check: 6, 28, 496, 8128.
+[ ] 8. ./trash.sh FILE (Linux)
+    Moves a file into "~/trash" instead of deleting it. If a file with
+    that name is already there, it adds a number, so nothing is ever
+    lost.
 
 Sun Jan 31
 ----------
@@ -68,7 +61,7 @@ Sun Jan 31
 CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
 files and I'll mark them.
 
-[ ] 11. ./expand.sh FILE (Linux)
+[ ] 9. ./expand.sh FILE (Linux)
     Each line is a character and a count. Print the character that many
     times, one row per line, then "total: X". A count of 0 prints an
     empty line. An unreadable file exits with 1.

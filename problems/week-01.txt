@@ -1,38 +1,12 @@
 WEEK 1 (JAN 4 TO 10)
 ====================
 
-Linux: paths, links, quoting, permissions. C: variables, printing, first
-decisions.
+For Lab 2: quoting, "grep", redirection, pipes and "find".
 
 Mon Jan 4
 ---------
 
-[ ] 1. Path puzzle (Linux)
-    You're in "/usr/share/man". On paper, write the shortest relative
-    path to "/usr/bin", to "/etc" and to "/var/log". Test each one with
-    "ls".
-
-[ ] 2. Receipt (C)
-    Store the prices 4.50, 12.25 and 0.99, then print the total with two
-    decimals.
-    Check: 17.74.
-
-Tue Jan 5
----------
-
-[ ] 3. Two kinds of link (Linux)
-    Make a file with some text, one hard link to it and one symbolic
-    link to it. Look at them with "ls -li". Delete the original file.
-    Which link still works, and why?
-
-[ ] 4. Celsius (C)
-    Convert Celsius to Fahrenheit and print one decimal.
-    Check: 25 gives 77.0 and 0 gives 32.0.
-
-Wed Jan 6
----------
-
-[ ] 5. Quote maze (Linux)
+[ ] 1. Quote maze (Linux)
     Predict each line on paper, then run it. Explain every one you got
     wrong.
 
@@ -43,34 +17,76 @@ Wed Jan 6
         echo *
         echo "*"
 
-[ ] 6. Type trap (C)
-    Print "7/2", "7.0/2" and "7%2". Explain why the first two differ.
-    Check: 3, 3.5 and 1.
+[ ] 2. Path puzzle (Linux)
+    You're in "/usr/share/man". On paper, write the shortest relative
+    path to "/usr/bin", to "/etc" and to "/var/log". Test each one with
+    "ls".
+
+Tue Jan 5
+---------
+
+[ ] 3. Predict the matches (Linux)
+    Make a file with four lines: "abc", "a.c", "ac" and "abbc". On
+    paper, write which lines each command prints: grep 'a.c', grep
+    'a\.c', grep 'ab*c', grep '^a.*c$'. Then test them.
+    Check: 2, 1, 3 and 4 lines.
+
+[ ] 4. Word hunt (Linux)
+    Install a word list with "sudo apt install wamerican". In
+    "/usr/share/dict/words", use "grep" to find words that start with
+    "q" and don't have "u" next, and five-letter words that start and
+    end with the same letter.
+
+Wed Jan 6
+---------
+
+[ ] 5. Both halves (Linux)
+    In "/etc/passwd", use "grep" to count the lines that end in
+    "nologin" or "false". Then count the lines that don't.
+    Check: the two numbers add up to the number of lines in the file.
+
+[ ] 6. Phone numbers (Linux)
+    Write a "grep" that finds lines holding nothing but a phone number
+    like "416-555-0199".
+    Check: "416-555-0199" matches. "4165550199" and "x416-555-01999"
+    don't.
 
 Thu Jan 7
 ---------
 
-[ ] 7. Locked folder (Linux)
+[ ] 7. Split the streams (Linux)
+    Run "ls /etc /nope" so the good output goes to "out.txt" and the
+    error goes to "err.txt". Then run it again so both go to "all.txt".
+
+[ ] 8. Count the z's (Linux)
+    How many commands in "/usr/bin" start with the letter "z"? Get the
+    number with one line, without counting by eye.
+
+Fri Jan 8
+---------
+
+[ ] 9. Big files (Linux)
+    Print only the number of files under "/usr" that are bigger than 5
+    MB, with no error messages on screen.
+
+[ ] 10. How many really? (Linux)
+    Write what every part of "ls -a ~ | wc -l" does. Then predict
+    whether "ls ~ | wc -l" gives a bigger or smaller number, and why.
+    Run both and correct your answer.
+
+Sat Jan 9
+---------
+
+[ ] 11. Locked folder (Linux)
     Work as a normal user, because root ignores permissions. Make a
     folder with one file in it. Take away the folder's "x", then try
     "ls", "cd" and "cat" on the file. Put "x" back, take away "r", and
     try again. What does each letter do for a folder?
 
-[ ] 8. Bigger one (C)
-    Read two whole numbers with "scanf" and print the bigger one, or
-    "equal".
-
-Fri Jan 8
----------
-
-[ ] 9. Default permissions (Linux)
-    Find out what "umask" prints on your machine. Use it to predict the
-    permissions of a new file and a new folder, then make both and
-    check.
-
-[ ] 10. Leap year (C)
-    Read a year and print "leap" or "not leap".
-    Check: 1900 not leap, 2000 leap, 2024 leap, 2026 not leap.
+[ ] 12. Two kinds of link (Linux)
+    Make a file with some text, one hard link to it and one symbolic
+    link to it. Look at them with "ls -li". Delete the original file.
+    Which link still works, and why?
 
 Sun Jan 10
 ----------
@@ -78,7 +94,7 @@ Sun Jan 10
 CPS 393 style. 25 minutes and 5 marks each, man pages only. Send me your
 files and I'll mark them.
 
-[ ] 11. Lab 1 style (Linux)
+[ ] 13. Lab 1 style (Linux)
     Give two "chmod" commands for each, one with numbers and one with
     letters. (a) "notes.txt" is "-rw-rw-rw-". Only the owner should be
     able to change it, and everyone can still read it. (b) The folder

@@ -1,7 +1,9 @@
 SETUP WEEK (DEC 28 TO JAN 3)
 ============================
 
-Moving around, permissions, and your first C files.
+Labs 1 and 2: moving around, permissions and filename patterns. On your
+Mac, type "bash" first and press Enter, because patterns work a little
+differently in the Mac's own shell.
 
 Mon Dec 28 (the set you got in chat)
 ------------------------------------
@@ -29,9 +31,14 @@ Tue Dec 29
     write the numbers for "rw-rw-r--", "r-x------" and "rwxr-x---".
     Check all six with "chmod" and "ls -l" on a test file.
 
-[ ] 5. Hello from blank (C)
-    "hello.c" prints your first name on one line and "Day 2" on the
-    next. Compile with "gcc -Wall hello.c -o hello" and get no warnings.
+[ ] 5. First patterns (Linux)
+    Read the wildcards part of chapter 4 first. Make the files "cat.txt
+    cart.txt cut.c dog.txt notes" with "touch". Write one "ls" pattern
+    for each: (a) names ending in ".txt", (b) names starting with "c",
+    (c) names with exactly three characters before the dot, (d) names
+    exactly five characters long.
+    Check: (a) 3 names, (b) 3 names, (c) cat.txt, cut.c and dog.txt, (d)
+    cut.c and notes.
 
 [ ] 6. Tree from memory (Linux)
     Build a folder "school" that holds "cps393" and "python", with
@@ -46,14 +53,17 @@ Tue Dec 29
 Wed Dec 30
 ----------
 
-[ ] 8. Rectangle (C)
-    Store a width of 7 and a height of 4 in variables, then print the
-    area and the perimeter.
-    Check: 28 and 22.
+[ ] 8. Pattern match (Linux)
+    Make the files "a1.txt a2.txt b1.txt b10.txt notes.md Report.TXT
+    .hidden". Write one pattern that lists exactly "a1.txt a2.txt
+    b1.txt", one that lists every text file whatever its capitals, and
+    one that lists only ".hidden".
 
-[ ] 9. Swap (C)
-    Store 3 and 9 in two variables. Print them, swap them using a third
-    variable, and print them again.
+[ ] 9. Read the pattern (Linux)
+    Make the files "a1.txt a12.txt b1.txt b.txt 3.txt". On paper, write
+    which names "*[0-9].txt" matches, and which names "[!a]*" matches.
+    Then test both with "ls".
+    Check: the first matches four names and the second matches three.
 
 [ ] 10. Move or rename? (Linux)
     Make a file "a.txt" and a folder "box". Write down what each of
@@ -75,42 +85,36 @@ Thu Dec 31
     delete one line, add a new one, search for a word, save and quit.
     Check: "wc -l" says 5.
 
-[ ] 13. Three mistakes (C)
-    Type this in exactly as it is, then fix it using only the compiler's
-    messages. Fix the first error, compile again, repeat.
-
-        #include <stdio.h>
-
-        int main(void)
-        {
-            int age = 19
-            printf("I am %d years old\n, age);
-            return 0
-        }
+[ ] 13. Three broken commands (Linux)
+    Make a file called "notes.txt" and a file called "My File.txt". Each
+    of these commands has one mistake. Run it, read the error, then fix
+    it: "chmod g+w, o-r notes.txt", "mkdir a/b/c", "cat My File.txt".
 
 Fri Jan 1
 ---------
 
-[ ] 14. Secret message (Linux)
-    "Lbh qvq vg" is English with every letter moved 13 places along the
-    alphabet. Decode it with one "echo", one pipe and one "tr".
+[ ] 14. Bracket puzzle (Linux)
+    Make the files "a.txt b1.txt c12.txt d1.txt". Predict what "ls
+    [a-c]?*.txt" lists before you run it, then explain why each of the
+    other names is left out.
+    Check: b1.txt and c12.txt.
 
 Sat Jan 2
 ---------
 
-[ ] 15. Count the z's (Linux)
-    How many commands in "/usr/bin" start with the letter "z"? Get the
-    number with one line, without counting by eye.
+[ ] 15. Not a digit (Linux)
+    Make the files "1a.txt 2b a1.txt b-2 .x9". Write one pattern for
+    names that don't start with a digit. Why doesn't ".x9" show up?
+    Check: a1.txt and b-2.
 
-[ ] 16. Minutes to hours (C)
-    Store 135 minutes and print it as hours and minutes, using "/" and
-    "%".
-    Check: 2 hours 15 minutes.
+[ ] 16. Pick by length (Linux)
+    In "/usr/bin", list only the commands with exactly two characters in
+    their name. Then list the ones with exactly three characters that
+    end in "t".
 
 Sun Jan 3
 ---------
 
 [ ] 17. Say it first (Linux)
-    Write what every part of "ls -a ~ | wc -l" does. Then predict
-    whether "ls ~ | wc -l" gives a bigger or smaller number, and why.
-    Run both and correct your answer.
+    Write what every part of "ls -ld /usr/s* /etc/[a-c]*.conf" means and
+    what you expect to see. Then run it and correct your answer.

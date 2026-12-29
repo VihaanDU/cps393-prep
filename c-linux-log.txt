@@ -19,13 +19,14 @@ Tick a line only after solving it from blank, with no hints.
 DAY 2: Tuesday, December 29, 2026
 
 GOAL
-  - Linux runs on my Mac, and uname prints Linux.
+  - Learn how filename patterns work, before any questions on them.
+  - Start Lab 2 Part I.
   - Solve problems 4 to 7 in problems/week-00.txt.
-  - Finish anything left from Lab 1.
 
 WHAT I DID
+  - Started Lab 2.
   [ ] 4. Permission drill          hints:
-  [ ] 5. Hello from blank (C)      hints:
+  [ ] 5. First patterns            hints:
   [ ] 6. Tree from memory          hints:
   [ ] 7. Careful copies            hints:
 
