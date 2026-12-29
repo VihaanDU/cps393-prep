@@ -1,10 +1,10 @@
-SETUP WEEK (DEC 29 TO JAN 3)
+SETUP WEEK (DEC 28 TO JAN 3)
 ============================
 
 Moving around, permissions, and your first C files.
 
-Tue Dec 29
-----------
+Mon Dec 28 (the set you got in chat)
+------------------------------------
 
 [ ] 1. Three ways there (Linux)
     From your home folder, get to "/usr/bin" in three different ways. At
@@ -21,6 +21,9 @@ Tue Dec 29
     what type one of your own text files is. Then open "/etc/services"
     one screen at a time, search for "ssh" inside it, and quit.
 
+Tue Dec 29
+----------
+
 [ ] 4. Permission drill (Linux)
     On paper: write the nine letters for "640", "711" and "555". Then
     write the numbers for "rw-rw-r--", "r-x------" and "rwxr-x---".
@@ -29,9 +32,6 @@ Tue Dec 29
 [ ] 5. Hello from blank (C)
     "hello.c" prints your first name on one line and "Day 2" on the
     next. Compile with "gcc -Wall hello.c -o hello" and get no warnings.
-
-Wed Dec 30
-----------
 
 [ ] 6. Tree from memory (Linux)
     Build a folder "school" that holds "cps393" and "python", with
@@ -43,6 +43,9 @@ Wed Dec 30
     folder. Rename one of the copies, then delete the originals. Run
     "ls" before and after every step.
 
+Wed Dec 30
+----------
+
 [ ] 8. Rectangle (C)
     Store a width of 7 and a height of 4 in variables, then print the
     area and the perimeter.
@@ -52,15 +55,27 @@ Wed Dec 30
     Store 3 and 9 in two variables. Print them, swap them using a third
     variable, and print them again.
 
+[ ] 10. Move or rename? (Linux)
+    Make a file "a.txt" and a folder "box". Write down what each of
+    these will do, then run them in order: "mv a.txt b.txt", "mv b.txt
+    box", "mv box crate", "mv crate/b.txt nowhere/".
+    Check: the last one gives an error, and "b.txt" is still inside
+    "crate".
+
+[ ] 11. Where do commands live? (Linux)
+    Use "type" on "cd", "ls", "man" and "echo". Which ones are built
+    into the shell, and which are files on the disk? For one that is a
+    file, go to its folder and find it with "ls".
+
 Thu Dec 31
 ----------
 
-[ ] 10. Editor drill (Linux)
+[ ] 12. Editor drill (Linux)
     In nano or Vim, write a 5-line file. Move the last line to the top,
     delete one line, add a new one, search for a word, save and quit.
     Check: "wc -l" says 5.
 
-[ ] 11. Three mistakes (C)
+[ ] 13. Three mistakes (C)
     Type this in exactly as it is, then fix it using only the compiler's
     messages. Fix the first error, compile again, repeat.
 
@@ -76,18 +91,18 @@ Thu Dec 31
 Fri Jan 1
 ---------
 
-[ ] 12. Secret message (Linux)
+[ ] 14. Secret message (Linux)
     "Lbh qvq vg" is English with every letter moved 13 places along the
     alphabet. Decode it with one "echo", one pipe and one "tr".
 
 Sat Jan 2
 ---------
 
-[ ] 13. Count the z's (Linux)
+[ ] 15. Count the z's (Linux)
     How many commands in "/usr/bin" start with the letter "z"? Get the
     number with one line, without counting by eye.
 
-[ ] 14. Minutes to hours (C)
+[ ] 16. Minutes to hours (C)
     Store 135 minutes and print it as hours and minutes, using "/" and
     "%".
     Check: 2 hours 15 minutes.
@@ -95,6 +110,7 @@ Sat Jan 2
 Sun Jan 3
 ---------
 
-[ ] 15. Say it first (Linux)
-    Before running "ls -lt /etc | head -5", write what every part does
-    and what you expect to see. Then run it and correct your answer.
+[ ] 17. Say it first (Linux)
+    Write what every part of "ls -a ~ | wc -l" does. Then predict
+    whether "ls ~ | wc -l" gives a bigger or smaller number, and why.
+    Run both and correct your answer.

@@ -1,7 +1,7 @@
 EXTRA C AND LINUX PROBLEMS
 ==========================
 
-194 problems from December 29 to April 21: 74 Linux and Bash, 120 C.
+196 problems from December 28 to April 21: 76 Linux and Bash, 120 C.
 They follow the daily plan. The Sunday ones copy the style of the CPS
 393 labs and tests.
 
@@ -22,7 +22,7 @@ notes, then come back: https://cs50.harvard.edu/x/notes/1/
 FILES
 -----
 
-week-00.txt   Setup week (Dec 29 to Jan 3)   10 Linux   5 C
+week-00.txt   Setup week (Dec 28 to Jan 3)   12 Linux   5 C
 week-01.txt   Week 1 (Jan 4 to 10)            6 Linux   5 C
 week-02.txt   Week 2 (Jan 11 to 17)           6 Linux   5 C
 week-03.txt   Week 3 (Jan 18 to 24)           6 Linux   5 C

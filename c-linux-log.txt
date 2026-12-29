@@ -20,15 +20,14 @@ DAY 2: Tuesday, December 29, 2026
 
 GOAL
   - Linux runs on my Mac, and uname prints Linux.
-  - Solve problems 1 to 5 in problems/week-00.txt.
+  - Solve problems 4 to 7 in problems/week-00.txt.
   - Finish anything left from Lab 1.
 
 WHAT I DID
-  [ ] 1. Three ways there          hints:
-  [ ] 2. Newest and biggest        hints:
-  [ ] 3. What is it?               hints:
   [ ] 4. Permission drill          hints:
   [ ] 5. Hello from blank (C)      hints:
+  [ ] 6. Tree from memory          hints:
+  [ ] 7. Careful copies            hints:
 
 WHAT I FOUND DIFFICULT
   Where I got stuck:
