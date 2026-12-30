@@ -24,6 +24,19 @@ Tick a line only after solving it from blank, with no hints.
 
 ----------------------------------------------------------------------
 
+DAY 4: Thursday, December 31, 2026
+
+GOAL
+  - Finish Lab 2 Part III b, the last question in Lab 2.
+  - Learn one terminal editor (nano or Vim), then use it to finish
+    lab1.txt from memory.
+  - Problems 12 and 13 in problems/week-00.txt, then 8 to 11 if there
+    is time.
+  - Redo problem 6 from blank and time it.
+  - Stop early for New Year's Eve.
+
+----------------------------------------------------------------------
+
 DAY 3: Wednesday, December 30, 2026
 
 GOAL
