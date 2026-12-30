@@ -17,6 +17,10 @@ Tick a line only after solving it from blank, with no hints.
   [ ] Patterns: saying "and" inside one pattern, with no space
   [ ] Splitting a longer question into parts by myself
   [ ] Putting a variable in the right place inside a path
+  [ ] Pipes: the second grep gets no filename
+  [ ] | inside the quotes is "or", | outside them is a pipe
+  [ ] ^ and $ are for lines, -w is for words
+  [ ] Checking which folder I'm in before I run a command
 
 ----------------------------------------------------------------------
 
@@ -28,6 +32,34 @@ GOAL
   - Get Linux running on my Mac, so uname prints Linux.
   - Problem 8 in problems/week-00.txt. 9 to 11 if there is time.
   - Redo one chmod with letters from blank.
+
+WHAT I DID
+  - Finished newday.sh, then rewrote it from blank in under 10 minutes.
+  - Finished all 6 grep questions in Lab 2 Part II, with hints on most.
+  - Finished Lab 2 Part III a, with hints.
+  - Started Part III b and moved it to tomorrow morning.
+  [ ] Problems 8 to 11 in problems/week-00.txt, not done yet
+  - Moved installing Linux on my Mac to Saturday, January 2.
+
+WHAT I FOUND DIFFICULT
+  - HARDEST PART (worked out from the day's chat): pipes and "or" in
+    grep. I kept giving the second grep a filename, which makes it
+    ignore what comes through the pipe. I also mixed up | inside the
+    quotes, which means "or", with | outside them, which is a pipe. It
+    clicked on question 6, when I saw the two side by side. I still got
+    a later check question wrong, so it needs another go.
+  - > and |. After > comes a file. After | comes a command.
+  - ^ and $ mark the start and end of a line, not of a word. For whole
+    words, grep has -w.
+  - Paths in newday.sh. It worked once I built them from the outside
+    in, starting with the outer folder.
+  - Which folder a command runs from. I opened a different goal.txt
+    that had the same name.
+  - Permission denied when deleting a file. The folder was missing w,
+    and deleting depends on the folder, not the file.
+
+REDO FROM BLANK ON: Friday, January 1 (grep questions 2 and 6)
+FIRST STEP TOMORROW: open findtest and run find .
 
 ----------------------------------------------------------------------
 
@@ -62,7 +94,9 @@ WHAT I FOUND DIFFICULT
     symbols. By question 10 I split it into four parts by myself.
   - newday.sh. echo shows the date but doesn't make a folder. The date
     has to go inside the path, in the right order. Still working on it.
-  - The hardest part, in my own words:
+  - HARDEST PART (worked out from the day's chat): building one long
+    command out of small parts. In both the folder tree and the pattern
+    questions, I knew the pieces but not how they fit on one line.
 
 REDO FROM BLANK ON: Thursday, December 31 (problem 6, and time it)
 FIRST STEP TOMORROW: open newday.sh and write the two paths on paper
@@ -95,6 +129,8 @@ WHAT I FOUND DIFFICULT
     the folder didn't exist yet.
   - The wrong folder. My first Git commit went to the wrong place.
     Running pwd before Git would have caught it.
-  - The hardest part, in my own words:
+  - HARDEST PART (worked out from the day's chat): permissions. I was
+    reading the symbols without knowing what each position stands for,
+    so the letters and the numbers both looked random at first.
 
 REDO FROM BLANK ON: Wednesday, December 30
