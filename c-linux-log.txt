@@ -13,7 +13,8 @@ Tick a line only after solving it from blank, with no hints.
   [x] Working out permission numbers (4, 2, 1), Dec 29
   [ ] Writing chmod with letters, with no spaces after the commas
   [ ] cp when the destination folder doesn't exist yet
-  [ ] Several paths in one command: each one starts from where I am
+  [x] Several paths in one command: each one starts from where I am,
+      Dec 31
   [ ] Patterns: saying "and" inside one pattern, with no space
   [ ] Splitting a longer question into parts by myself
   [ ] Putting a variable in the right place inside a path
@@ -21,6 +22,21 @@ Tick a line only after solving it from blank, with no hints.
   [ ] | inside the quotes is "or", | outside them is a pipe
   [ ] ^ and $ are for lines, -w is for words
   [ ] Checking which folder I'm in before I run a command
+  [ ] chmod: the group's number, and u=, g=, o= instead of rw-r--r--
+  [ ] 2>&1: the order of the symbols, and putting it before the pipe
+  [ ] Where a path starts: /, ~ or a plain name
+  [ ] Names with a space in them: quotes make it one name
+
+----------------------------------------------------------------------
+
+DAY 5: Friday, January 1, 2027
+
+GOAL
+  - Play day: watch Ben Eater's "Hello, world from scratch on a 6502"
+    and write one line on what surprised me.
+  - One chmod from blank, with letters and with numbers.
+  - Redo grep questions 2 and 6 from blank.
+  - Problem 14 in problems/week-00.txt. 8 to 11 if there is time.
 
 ----------------------------------------------------------------------
 
@@ -34,6 +50,38 @@ GOAL
     is time.
   - Redo problem 6 from blank and time it.
   - Stop early for New Year's Eve.
+
+WHAT I DID
+  - Finished Lab 2 Part III b, with hints. find couldn't read 455
+    folders on my Mac. That was the last question, so Lab 2 is
+    finished, 8 days ahead of the plan.
+  [x] 12. Editor drill, in nano    hints:
+      (my guess is 2 to 3 minutes the second time)
+  [x] 13. Three broken commands    hints: about 3
+  [x] Problem 6 from blank         hints: 0, under 3 minutes
+      (on Tuesday it took me eight commands)
+  - Wrote Lab 1 from memory, with hints. At the end I did a check with
+    no hints: cat, ls and paths were right, chmod wasn't yet.
+  - Saved lab1.txt and lab2.txt.
+  [ ] Problems 8 to 11, not done yet
+
+WHAT I FOUND DIFFICULT
+  - HARDEST PART (worked out from the day's chat): where a path
+    starts. / is the very top, ~ is my home folder, and a plain name
+    starts from where I am. It came up in find, in the folder tree and
+    in Lab 1. It was right in the last check, with no hints.
+  - 2>&1. I typed 2&1> at first, and put it after wc. It has to come
+    before the pipe, or the errors never get into it.
+  - Spaces. The terminal cuts a line at every space, so My File.txt
+    became two files until I made it one name.
+  - chmod. I missed the group's number again, and I wrote rw-r--r--.
+    That is how ls shows it, not what chmod takes.
+  - Fixing a command so it still does its job. My first fixes ran with
+    no errors but did something else.
+
+REDO FROM BLANK ON: Friday, January 1 (one chmod, both ways)
+FIRST STEP TOMORROW: do that chmod on paper, and check the middle
+number last
 
 ----------------------------------------------------------------------
 
