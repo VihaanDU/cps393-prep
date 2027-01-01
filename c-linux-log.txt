@@ -26,6 +26,23 @@ Tick a line only after solving it from blank, with no hints.
   [ ] 2>&1: the order of the symbols, and putting it before the pipe
   [ ] Where a path starts: /, ~ or a plain name
   [ ] Names with a space in them: quotes make it one name
+  [ ] chmod with letters: = replaces what was there, + adds to it
+  [ ] * can be empty, ? is always one character
+  [ ] sort before uniq, because copies have to be next to each other
+
+----------------------------------------------------------------------
+
+DAY 6: Saturday, January 2, 2027
+
+GOAL
+  - Finish Lab 3 program 1.
+  - Put my CPS 393 labs and practice tests in a folder called
+    cps393-labs.
+  - Try question 1 of the midterm 1 practice for 20 minutes with no
+    help, and save it as baseline.sh.
+  - Get Linux running on my Mac, so uname prints Linux.
+  - Problems 15 and 16 in problems/week-00.txt. 8 to 11 if there is
+    time.
 
 ----------------------------------------------------------------------
 
@@ -37,6 +54,40 @@ GOAL
   - One chmod from blank, with letters and with numbers.
   - Redo grep questions 2 and 6 from blank.
   - Problem 14 in problems/week-00.txt. 8 to 11 if there is time.
+
+WHAT I DID
+  [x] chmod, with letters and with numbers    hints: about 4
+      (then I did two more on my own files, and both were right)
+  [x] grep question 2 again                   hints: about 4
+  [x] grep question 6 again                   hints: about 5
+  [x] 14. Bracket puzzle                      hints: about 5
+  - Started Lab 3 early. It was planned for the middle of January.
+  - Learned cut, sort, uniq and $1, and wrote greet.sh.
+  [x] who.sh, a practice script with four commands joined by pipes
+      hints: about 2
+  [ ] Lab 3 program 1, nearly done: one small fix left
+  - Fixed a "permission denied" by myself.
+  [ ] Problems 8 to 11, not done yet
+  [ ] Ben Eater video (tick if done)
+
+WHAT I FOUND DIFFICULT
+  - HARDEST PART (worked out from the day's chat): where grep gets its
+    lines. If I give it a filename, it reads the file and ignores the
+    pipe. This came up in both grep questions, and again in Lab 3. In
+    between, I got it right in who.sh.
+  - Turning a question into parts. "And" is a second grep. "Or" goes
+    inside one grep. In question 6 I also left out the word "start".
+  - chmod with letters. = sets exactly what I write, and + adds to
+    what is there. I also put spaces after the commas again.
+  - * can be empty, but ? can't. So ?* means at least one character.
+  - Testing each filename against the pattern, one at a time. I was
+    making up patterns for the files instead.
+  - uniq only removes copies that are next to each other, so sort
+    comes first.
+
+REDO FROM BLANK ON: Sunday, January 3 (grep questions 2 and 6)
+FIRST STEP TOMORROW: look at the grep in Lab 3 program 1 and ask where
+its lines come from
 
 ----------------------------------------------------------------------
 
